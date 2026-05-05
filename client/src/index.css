@@ -1,0 +1,83 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 4%;
+    --foreground: 0 0% 95%;
+    --card: 0 0% 7%;
+    --card-foreground: 0 0% 95%;
+    --popover: 0 0% 7%;
+    --popover-foreground: 0 0% 95%;
+    --primary: 0 0% 95%;
+    --primary-foreground: 0 0% 4%;
+    --secondary: 0 0% 12%;
+    --secondary-foreground: 0 0% 95%;
+    --muted: 0 0% 12%;
+    --muted-foreground: 0 0% 55%;
+    --accent: 0 0% 12%;
+    --accent-foreground: 0 0% 95%;
+    --destructive: 0 62.8% 50%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 15%;
+    --input: 0 0% 12%;
+    --ring: 0 0% 70%;
+    --chart-1: 220 70% 50%;
+    --chart-2: 160 60% 45%;
+    --chart-3: 30 80% 55%;
+    --chart-4: 280 65% 60%;
+    --chart-5: 340 75% 55%;
+    --radius: 0.5rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+body::-webkit-scrollbar {
+  @apply w-[5px];
+}
+body::-webkit-scrollbar-track {
+  background: #111;
+}
+body::-webkit-scrollbar-thumb {
+  background: #333;
+  border-radius: 10px;
+}
+
+@layer components {
+  /* Force shadcn TabsList dark */
+  [role="tablist"] {
+    background-color: #18181b !important;
+    border: 1px solid #27272a !important;
+  }
+
+  /* Inactive tab */
+  [role="tab"] {
+    color: #71717a !important;
+    background-color: transparent !important;
+    box-shadow: none !important;
+  }
+
+  /* Active tab */
+  [role="tab"][data-state="active"] {
+    background-color: #3f3f46 !important;
+    color: #ffffff !important;
+    box-shadow: none !important;
+  }
+
+  /* Disabled button (e.g. Sign in before filling form) */
+  button:disabled {
+    background-color: #27272a !important;
+    color: #52525b !important;
+    opacity: 1 !important;
+    cursor: not-allowed !important;
+  }
+}
