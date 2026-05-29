@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const axiosInstance = axios.create({
-  baseURL: "http://localhost:5001", // ✅ match your actual server port
+  baseURL: "https://skill-bridge-1-9uzu.onrender.com",
 });
 
 axiosInstance.interceptors.request.use(
